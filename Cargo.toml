@@ -1,6 +1,6 @@
 [package]
 name = "pxwindow"
-version = "0.1.4"
+version = "0.1.5"
 edition = "2024"
 description = "Library for generating apodization windows for signal processing"
 readme = "README.md"
@@ -9,11 +9,10 @@ license = "BSD-3-Clause OR Apache-2.0"
 authors = ["Radzivon Bartoshyk"]
 documentation = "https://github.com/awxkee/pxwindow"
 categories = ["algorithms", "science"]
-homepage = "https://github.com/awxkee/pxwindow"
 repository = "https://github.com/awxkee/pxwindow"
 exclude = ["*.jpg", "/assets", "*.png", "*.sh", "/assets/*"]
 rust-version = "1.87.0"
 
 [dependencies]
-pxfm = "^0.1.26"
+pxfm = { version = "0.2.0", features = ["bessel"] }
 num-traits = "0.2.19"
